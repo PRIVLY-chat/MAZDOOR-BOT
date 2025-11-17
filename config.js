@@ -16,15 +16,15 @@
     ],
     "eventDisabled": [],
     "BOTOWNER": "Zeeshan Altag",
-    "OWNERLINK": "https://www.facebook.com/profile.php?id=zeeshanofficial01",
-    "OWNERID": "100009593303125",
+    "OWNERLINK": "https://m.facebook.com/kutidaraman",
+    "OWNERID": "100015427545030",
     "BOTCREATOR": "Zeeshan Altaf",
-    "CREATORLINK": "https://www.facebook.com/profile.php?id=zeeshanofficial01",
-    "CREATORID": "100009593303125",
+    "CREATORLINK": "https://m.facebook.com/kutidaraman",
+    "CREATORID": "100015427545030",
     "BOTNAME": "𝐋𝐄𝐀𝐑𝐍 𝐅𝐎𝐑 𝐁𝐄𝐆𝐈𝐍𝐍𝐄𝐑𝐒",
     "PREFIX": ".",
     "ADMINBOT": [
-        "100009593303125",
+        "100015427545030",
         "",
         "",
         "",
@@ -213,4 +213,5 @@
     "tiktok": {
         "API_KEY": "mzkFree_722124509AC10"
     }
+
 }
